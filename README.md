@@ -1,4 +1,7 @@
-# CareerFit
+
+<header>
+  <h1 align="center">CareerFit AI</h1>
+</header>
 
 <p align="center">
   <strong>AI-Powered, Explainable Resume-to-Job Matching</strong>
