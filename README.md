@@ -1077,7 +1077,7 @@ Do not claim an open-source license until an actual license file has been added 
 
 ## Author
 
-**Kousumi**
+**Ritam Polley**
 
 CareerFit — Resume-to-job matching powered by AI, semantic matching, and explainable analysis.
 
