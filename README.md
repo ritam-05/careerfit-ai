@@ -1064,23 +1064,3 @@ Potential future improvements include:
 * Improved observability and monitoring.
 
 ---
-
-## License
-
-This project is currently provided for development and educational purposes.
-
-If an open-source license is added to the repository, replace this section with the corresponding license information.
-
-Do not claim an open-source license until an actual license file has been added to the repository.
-
----
-
-## Author
-
-**Ritam Polley**
-
-CareerFit — Resume-to-job matching powered by AI, semantic matching, and explainable analysis.
-
-<p align="center">
-  <strong>Understand your fit. Improve your resume. Prepare for your next opportunity.</strong>
-</p>
